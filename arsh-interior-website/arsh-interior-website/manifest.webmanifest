@@ -1,0 +1,11 @@
+{
+  "name": "Arsh Interior Solution",
+  "short_name": "Arsh Interior",
+  "description": "Interior design portfolio and consultation site for Arsh Interior Solution, Ghaziabad.",
+  "start_url": "./index.html",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#1f2937",
+  "lang": "en-IN",
+  "categories": ["lifestyle", "business"]
+}
