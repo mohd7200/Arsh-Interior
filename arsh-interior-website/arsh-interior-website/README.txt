@@ -4,4 +4,4 @@ Open index.html in any browser. Images are already embedded inside index.html, s
 The images folder holds the same design photos as separate files for reuse.
 Fonts load from Google Fonts when online.
 WhatsApp: +91 99103 40178
-Address: Near Crossing Sai Garden, Shaberi, Ghaziabad
+Address: Near Crossing Sai Garden, Shaberi, Ghaziabad.
